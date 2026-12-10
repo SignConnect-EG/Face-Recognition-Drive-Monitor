@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Biometric data and logs created at runtime (never commit these)
+face_images/*
+!face_images/.gitkeep
+*_encodings.pkl
+attendance_log.txt
